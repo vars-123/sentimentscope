@@ -92,7 +92,7 @@ graph TD
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/sentimentscope.git
+   git clone https://github.com/vars-123/sentimentscope.git
    cd sentimentscope
    ```
 
@@ -277,10 +277,10 @@ Evaluates model performance.
 
 ## Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+**Varshitha T L**
+- GitHub: [@vars-123](https://github.com/vars-123)
+- LinkedIn: [Varshitha T L](https://www.linkedin.com/in/varshitha-t-l/)
+- Email: varshithatl731@gmail.com
 
 ## License
 

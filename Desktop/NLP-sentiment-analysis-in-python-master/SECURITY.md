@@ -15,7 +15,7 @@ We take the security of SentimentScope seriously. If you have discovered a secur
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please send an email to [your-email@example.com] with:
+Instead, please send an email to varshithatl731@gmail.com with:
 
 - A description of the vulnerability
 - Steps to reproduce the issue
@@ -65,7 +65,7 @@ Instead, please send an email to [your-email@example.com] with:
 
 For security-related questions or concerns, please contact:
 
-- Email: [your-email@example.com]
-- GitHub: [@yourusername](https://github.com/yourusername)
+- Email: varshithatl731@gmail.com
+- GitHub: [@vars-123](https://github.com/vars-123)
 
 Thank you for helping keep SentimentScope secure!

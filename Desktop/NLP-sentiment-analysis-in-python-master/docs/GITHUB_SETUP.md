@@ -100,7 +100,7 @@ classification, cross-validation, model-evaluation
 
 ### Repository URL Structure
 ```
-https://github.com/yourusername/sentimentscope
+https://github.com/vars-123/sentimentscope
 ```
 
 ## README Badges (Add to README.md)
@@ -262,7 +262,7 @@ Add to your GitHub profile README:
 ```markdown
 ### Featured Projects
 
-🔬 [SentimentScope](https://github.com/yourusername/sentimentscope) - NLP sentiment analysis with 85%+ accuracy
+🔬 [SentimentScope](https://github.com/vars-123/sentimentscope) - NLP sentiment analysis with 85%+ accuracy
 - Python, scikit-learn, NLTK
 - Interactive CLI, cross-validation, production-ready
 ```
@@ -293,7 +293,7 @@ git init
 git add .
 git commit -m "feat: initial project release"
 git branch -M main
-git remote add origin https://github.com/yourusername/sentimentscope.git
+git remote add origin https://github.com/vars-123/sentimentscope.git
 git push -u origin main
 
 # Verify everything is correct

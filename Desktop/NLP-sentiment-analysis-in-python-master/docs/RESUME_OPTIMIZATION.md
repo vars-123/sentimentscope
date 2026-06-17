@@ -121,7 +121,7 @@ Built a production-ready NLP application that automatically classifies customer 
 
 **Dataset:** 10,000+ Amazon Fine Food Reviews
 
-**Link:** https://github.com/yourusername/sentimentscope
+**Link:** https://github.com/vars-123/sentimentscope
 
 ---
 

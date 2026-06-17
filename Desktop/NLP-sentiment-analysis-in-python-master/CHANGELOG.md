@@ -51,6 +51,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Naive Bayes classification
 - Basic CLI interface
 
-[Unreleased]: https://github.com/yourusername/sentimentscope/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/yourusername/sentimentscope/compare/v0.1.0...v1.0.0
-[0.1.0]: https://github.com/yourusername/sentimentscope/releases/tag/v0.1.0
+[Unreleased]: https://github.com/vars-123/sentimentscope/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/vars-123/sentimentscope/compare/v0.1.0...v1.0.0
+[0.1.0]: https://github.com/vars-123/sentimentscope/releases/tag/v0.1.0
